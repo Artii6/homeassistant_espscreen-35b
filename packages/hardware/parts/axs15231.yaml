@@ -1,0 +1,8 @@
+# AXS15231B capacitive touchscreen over I2C.
+
+touchscreen:
+  - platform: axs15231
+    id: ts_touch
+    i2c_id: touch_bus
+    display: my_display
+    update_interval: 20ms
